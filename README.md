@@ -14,6 +14,14 @@ Plataforma e-commerce full-stack desarrollada en equipo con **Laravel 10**, **Re
 
 ---
 
+## Capturas
+
+| Vista de producto | Carrito de compras | Factura |
+| :---: | :---: | :---: |
+| <img width="1173" height="837" alt="Vista de producto" src="https://github.com/user-attachments/assets/58ee20db-de3a-4592-a92f-9b371f5f6be6" /> | <img width="1867" height="725" alt="Carrito de compras" src="https://github.com/user-attachments/assets/80dda76f-dc97-4736-91fa-3e297a20d2c4" /> | <img width="957" height="843" alt="Factura" src="https://github.com/user-attachments/assets/6683fd37-930f-43fa-b11f-e77b5a5a1873" /> |
+
+---
+
 ## Mi Participación en el Proyecto
 
 Shopelia se construyó de forma colaborativa en equipo. Mis principales áreas de trabajo fueron:
